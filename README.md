@@ -32,6 +32,14 @@ In the desktop app: click **+** next to the prompt box, then **Plugins**, then
 There is nothing to set up. You don't need Node or Python. Tested on Claude
 Code 2.1.346; if nothing happens on an older version, update first.
 
+### About the install warning
+
+Claude Code warns that this plugin "may approve or rewrite every tool call".
+You see that because Groundhog watches tool calls to spot repeated errors. It
+never approves, blocks or changes a command. It only adds its note after the
+same error keeps coming back. The code that does this is short, and you can
+read it in [`hooks/register.ts`](hooks/register.ts).
+
 ## How it spots a loop
 
 - **You keep saying so.** Three messages like "still broken", "same error" or
