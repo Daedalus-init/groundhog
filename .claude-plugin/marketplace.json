@@ -1,0 +1,12 @@
+{
+  "name": "groundhog",
+  "owner": { "name": "Daedalus-init" },
+  "description": "Breaks the \"still broken\" loop.",
+  "plugins": [
+    {
+      "name": "groundhog",
+      "source": "./",
+      "description": "Notices when you and the AI are stuck on the same bug, and makes it stop and rethink."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "groundhog",
+  "version": "0.1.0",
+  "description": "Notices when you and the AI are stuck on the same bug, and makes it stop and rethink.",
+  "author": { "name": "Daedalus-init" },
+  "license": "MIT",
+  "keywords": ["debugging", "vibe-coding", "loop", "stuck"]
+}
